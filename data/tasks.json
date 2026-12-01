@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-25T07:02:22.226Z",
+  "updated": "2026-12-01T06:01:44.125Z",
   "tasks": [
     {
       "id": 1,
@@ -1584,6 +1584,11 @@
           "name": "AHTH-Graph-Generator",
           "icon": "db",
           "url": "https://ahth-graph-generator.github.io/"
+        },
+        {
+          "name": "EEPROM Programmer device",
+          "icon": "chip",
+          "url": "https://eeprom-programmer-device.github.io/"
         },
         {
           "name": "Software Commonsite",
