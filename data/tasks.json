@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T06:01:44.125Z",
+  "updated": "2026-12-03T04:54:13.049Z",
   "tasks": [
     {
       "id": 1,
@@ -322,9 +322,10 @@
             "en": "Make BOM and Release document",
             "th": "จัดทำ BOM และเอกสารการอนุมัติ"
           },
-          "status": "todo",
+          "status": "done",
           "start": "2026-11-25",
-          "due": "2026-11-30"
+          "due": "2026-11-30",
+          "done": "2026-11-30"
         },
         {
           "id": "4.6",
@@ -332,9 +333,10 @@
             "en": "Massprod Point",
             "th": "จุด Massprod"
           },
-          "status": "todo",
+          "status": "done",
           "start": "2026-11-30",
           "due": "2026-11-30",
+          "done": "2026-11-30",
           "updates": [
             {
               "date": "2026-11-11",
