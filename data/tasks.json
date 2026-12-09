@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T04:54:42.506Z",
+  "updated": "2026-12-09T06:24:56.048Z",
   "tasks": [
     {
       "id": 1,
@@ -542,12 +542,18 @@
       },
       "project": "FUJI/HOSHI",
       "status": "todo",
-      "start": "2026-11-25",
-      "due": "2026-12-11",
+      "start": "2026-12-01",
+      "due": "2027-01-08",
       "desc": {
         "en": "Make the software and test with RQA before day1 but the document will make later.",
         "th": "ให้พัฒนาซอฟต์แวร์และทดสอบกับ RQA ก่อนถึงวันเริ่มต้นใช้งานจริง (Day 1) ส่วนเอกสารต่าง ๆ ให้จัดทำตามมาในภายหลัง"
       },
+      "links": [
+        {
+          "name": "DSCP R-26-0457",
+          "url": "\\\\ahthkab03v\\Common\\08_Design_Refrigerator_Share\\Revised Slip\\DSCP Test review (Excel)\\2026\\DSCP R-26-0458 Update software V00R40 to V00R42 for improve I2C function for FUJI GEN2 and HOSHI H10 GEN2.xlsx"
+        }
+      ],
       "subtasks": [
         {
           "id": "8.1",
@@ -556,8 +562,8 @@
             "th": "เตรียมจุดที่มีการเปลี่ยนแปลงการออกแบบและการทดสอบโดยดีไซล์"
           },
           "status": "todo",
-          "start": "2026-11-25",
-          "due": "2026-11-30"
+          "start": "2026-12-01",
+          "due": "2026-12-11"
         },
         {
           "id": "8.2",
@@ -566,8 +572,8 @@
             "th": "ตรวจสอบยืนยันซอฟแวร์กับ RQA"
           },
           "status": "todo",
-          "start": "2026-12-01",
-          "due": "2026-12-04"
+          "start": "2026-12-14",
+          "due": "2026-12-25"
         },
         {
           "id": "8.3",
@@ -576,8 +582,8 @@
             "th": "จัดเตรียมและกำหนดค่าซอฟต์แวร์ โดยหารือร่วมกับ RQA EC ELEC"
           },
           "status": "todo",
-          "start": "2026-12-07",
-          "due": "2026-12-09"
+          "start": "2026-12-21",
+          "due": "2026-12-25"
         },
         {
           "id": "8.4",
@@ -586,8 +592,8 @@
             "th": "จัดทำ BOM และนำไปใช้งาน"
           },
           "status": "todo",
-          "start": "2026-12-09",
-          "due": "2026-12-11"
+          "start": "2027-01-04",
+          "due": "2027-01-08"
         }
       ]
     },
