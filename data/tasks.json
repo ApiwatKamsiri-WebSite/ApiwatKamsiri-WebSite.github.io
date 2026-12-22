@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T04:56:17.876Z",
+  "updated": "2026-12-22T03:41:45.517Z",
   "tasks": [
     {
       "id": 1,
@@ -582,9 +582,10 @@
             "en": "Prepare and config software meeting with RQA EC ELEC",
             "th": "จัดเตรียมและกำหนดค่าซอฟต์แวร์ โดยหารือร่วมกับ RQA EC ELEC"
           },
-          "status": "todo",
+          "status": "doing",
           "start": "2026-12-21",
-          "due": "2026-12-25"
+          "due": "2026-12-25",
+          "progress": 50
         },
         {
           "id": "8.4",
