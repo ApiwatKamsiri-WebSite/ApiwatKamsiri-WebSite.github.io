@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T07:23:52.229Z",
+  "updated": "2026-12-23T07:24:25.504Z",
   "tasks": [
     {
       "id": 1,
@@ -572,9 +572,10 @@
             "en": "Test confirm software with RQA teams",
             "th": "ตรวจสอบยืนยันซอฟแวร์กับ RQA"
           },
-          "status": "todo",
+          "status": "doing",
           "start": "2026-12-14",
-          "due": "2026-12-25"
+          "due": "2026-12-25",
+          "progress": 20
         },
         {
           "id": "8.3",
